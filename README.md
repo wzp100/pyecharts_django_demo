@@ -212,7 +212,7 @@ pyecharts_django_demo/
 
 ## 许可证
 
-[MIT License](LICENSE)
+[MITNC-1.0 (No Claude)](LICENSE)
 
 # 网页分析
 
